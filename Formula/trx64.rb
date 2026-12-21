@@ -13,19 +13,19 @@
 class Trx64 < Formula
   desc "Commodore 64 runtime: WebSocket daemon with A/V and monitor, terminal cockpit"
   homepage "https://github.com/Jondalar/TRX64"
-  version "0.14.9"
+  version "0.14.10"
   license "GPL-3.0-or-later"
 
   # Every macOS and Linux target the CI publishes: arm64 and x86_64 on both.
   on_macos do
     on_arm do
-      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.9/trx64-0.14.9-macos-arm64.tar.gz"
-      sha256 "f9b6269c52e76e726baa6fbce576e6e30ef0c0a3bf32b77783eac893d4fff236"
+      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.10/trx64-0.14.10-macos-arm64.tar.gz"
+      sha256 "97a66ce1b33d180e277fc00ca8dc35adb5444dc264ebc710d4f350760bf339f7"
     end
     on_intel do
       # Cross-built on Apple silicon with --target x86_64-apple-darwin.
-      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.9/trx64-0.14.9-macos-x86_64.tar.gz"
-      sha256 "c143b94a9aa995ad287e50c86f44885395544c87191cfba4f423e607a0e6ada3"
+      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.10/trx64-0.14.10-macos-x86_64.tar.gz"
+      sha256 "675a02bc143583f2fbd282ef4bc60ff13b2e4da85e328a78d8cfab50a50eafaf"
     end
   end
 
@@ -33,13 +33,13 @@ class Trx64 < Formula
     on_intel do
       # Built in a rust:bookworm container; the binary's own symbols put the floor at
       # glibc 2.34, so Ubuntu 22.04, Debian 12, RHEL 9 and newer.
-      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.9/trx64-0.14.9-linux-x86_64.tar.gz"
-      sha256 "78d584779ceb26bfd14041c3768ae16424d8b82406a46b652eb2ec1aac3333f4"
+      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.10/trx64-0.14.10-linux-x86_64.tar.gz"
+      sha256 "cfbb63662d7ded8151cbac115e3fd9fecde2cf5e8aeb68ef61325c450d2f2aac"
     end
     on_arm do
       # Same rust:bookworm container and glibc 2.34 floor as x86_64, on an arm64 runner.
-      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.9/trx64-0.14.9-linux-arm64.tar.gz"
-      sha256 "17c3c5103f2b2e05e1f99e861f60442bcc13d47bea9a6068126ff69329997673"
+      url "https://github.com/Jondalar/TRX64/releases/download/v0.14.10/trx64-0.14.10-linux-arm64.tar.gz"
+      sha256 "71d2e8ddca6e81c84567fefb75ccab3daad4967214bc08f205c31feaddb379b4"
     end
   end
 
